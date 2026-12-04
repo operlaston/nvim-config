@@ -8,6 +8,17 @@ return {
           header = [[LazyVim]],
         },
       },
+      picker = {
+        sources = {
+          explorer = {
+            layout = {
+              layout = {
+                width = 32,
+              },
+            },
+          },
+        },
+      },
     },
     keys = {
       {
