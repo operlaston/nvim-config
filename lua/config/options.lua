@@ -3,3 +3,6 @@
 -- Add any additional options here
 
 vim.opt.clipboard = ""
+
+-- Disable format on save (use <leader>cf to format manually)
+vim.g.autoformat = false
